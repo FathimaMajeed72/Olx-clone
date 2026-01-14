@@ -1,0 +1,18 @@
+
+.login-box {
+  max-width: 420px;   
+  border-radius: 10px;
+}
+
+
+.google-btn {
+  width: 320px;      
+}
+
+
+div[data-testid="flowbite-modal"] > div {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
